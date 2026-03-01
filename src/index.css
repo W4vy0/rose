@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Dancing+Script:wght@400;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Song+Myung&family=Gowun+Batang:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel Decorative", cursive;
+  --font-serif: "Playfair Display", serif;
+  --font-body: "Crimson Text", serif;
+  --font-hand: "Dancing Script", cursive;
+  --font-kr-title: "Song Myung", serif;
+  --font-kr-body: "Gowun Batang", serif;
+
+  --color-paper: #f0e6d2;
+  --color-paper-dark: #e3d5b8;
+  --color-ink: #2c2c2c;
+  --color-blood: #8a1c1c;
+  --color-gold: #c5a059;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: #1a1a1a;
+  color: var(--color-ink);
+  overflow-x: hidden;
+}
+
+.texture-paper {
+  background-color: var(--color-paper);
+  background-image: url("https://www.transparenttextures.com/patterns/aged-paper.png");
+}
+
+.texture-wood {
+  background-color: #2a2318;
+  background-image: url("https://www.transparenttextures.com/patterns/wood-pattern.png");
+}
+
+.texture-gothic {
+  background-color: #050505;
+  background-image: url("https://www.transparenttextures.com/patterns/black-linen.png");
+  background-blend-mode: multiply;
+}
+
+.texture-rose {
+  background-color: #0a0505;
+  background-image: url("https://www.transparenttextures.com/patterns/black-scales.png");
+  position: relative;
+}
+
+.texture-rose::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 0%, #000000 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.handwritten {
+  font-family: var(--font-hand);
+}
